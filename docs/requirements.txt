@@ -3,7 +3,7 @@ scipy
 numpy
 git+https://github.com/HIP-infrastructure/BIDS_Manager.git@dev
 m2r2 == 0.3.2
-docutils == 0.18.1
+docutils == 0.23.1
 commonmark == 0.9.1
 pydot >= 1.2.3
 sphinx >= 6.1.3
